@@ -1,0 +1,10 @@
+{
+  "name": "cso-prophunt-ck",
+  "version": "1.0.0",
+  "private": true,
+  "description": "카스온라인 사물 숨바꼭질 CK 안내 사이트",
+  "scripts": {
+    "dev": "node serve.mjs",
+    "check": "node --check script.js && node --check serve.mjs"
+  }
+}
