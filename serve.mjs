@@ -4,8 +4,8 @@ import { dirname, extname, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = dirname(fileURLToPath(import.meta.url));
-const allowed = new Set(['index.html', 'style.css', 'script.js', 'event.ics', 'assets/scene.svg', 'assets/social.svg', 'assets/favicon.svg']);
-const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.ics': 'text/calendar; charset=utf-8' };
+const allowed = new Set(['index.html', 'style.css', 'script.js', 'event.ics', 'assets/scene.svg', 'assets/social.svg', 'assets/favicon.svg', 'assets/poster.png']);
+const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.ics': 'text/calendar; charset=utf-8' };
 const port = Number(process.env.PORT || 4173);
 http.createServer(async (request, response) => {
   try {
